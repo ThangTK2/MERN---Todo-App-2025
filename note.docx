@@ -1,0 +1,31 @@
+BE:
+cài dev tool (nodemon để auto reload) || npm install --save-dev nodemon = npm install nodemon -D
+
+
+- tasksControllers.js: là nơi chứa logic xử lý các yêu cầu liên quan đến tasks (tạo, đọc, cập nhật, xóa).
+- tasksRouters.js: là nơi định nghĩa các tuyến đường (routes) cho các yêu cầu liên quan đến tasks và liên kết chúng với các hàm trong tasksControllers.js.
+
+
+Mongo DB:
+nht1072_db_user
+JnswaYVLCvRnar6z
+
+
+
+======================
+
+
+FE:
+
+"dependencies": {
+    "axios": "^1.12.2",
+    "lucide-react": "^0.544.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router": "^7.9.1",
+    "sonner": "^2.0.7"
+  },
+
+
+ sonner: thông báo dạng popup, giong toast
+ lucide-react: bộ sưu tập icon
